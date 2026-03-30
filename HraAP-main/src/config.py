@@ -1,0 +1,8 @@
+# Nastavení obrazovky
+WIDTH = 800
+HEIGHT = 600
+FPS = 60
+
+# Barvy (RGB formát)
+BLACK = (0, 0, 0)
+WHITE = (255, 255, 255)
